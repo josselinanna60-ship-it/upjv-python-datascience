@@ -18,7 +18,7 @@ Python & Data Science réalisés sur Google Colab.
 | [TD3]() | Les bases de Python | :white_check_mark: |
 | [TD4]()  | Les Fonctions et Numpy | :white_check_mark: |
 | [TD5]() | Matplotlib, dictionnaires et Pandas | :white_check_mark: |
-| [TD6]() | Logique, flux de contrôle et boucles | :white_check_mark: |
+| [TD6](td06_enonce.ipynb) | Logique, flux de contrôle et boucles | :white_check_mark: |
 | [TD7]() | Étude de cas et mini-projet 1 | :white_check_mark: |
 | [TD8]() | Pandas : agrégation et transformation | :white_check_mark: |
 
